@@ -24,7 +24,7 @@ Connects your Vallox Air Ventilation system into your ioBroker home automation.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 1.6.2 (2027-01-01)
 - (hacki11) Update dependencies
 
 ### 1.6.1 (2026-07-18)
@@ -44,10 +44,6 @@ Connects your Vallox Air Ventilation system into your ioBroker home automation.
 * Add support for NodeJS 18 as long as iobroker supports
 * Add devcontainer for development
 * Add release script
-
-### 1.4.0
-* Maintenance Release
-* Bump engines to NodeJS 20 as minimum version
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

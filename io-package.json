@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "valloxmv",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "news": {
+      "1.6.2": {
+        "en": "Update dependencies",
+        "de": "Abhängigkeiten updaten",
+        "ru": "Обновить зависимости",
+        "pt": "Atualizar dependências",
+        "nl": "Afhankelijkheden bijwerken",
+        "fr": "Mettre à jour les dépendances",
+        "it": "Aggiorna dipendenze",
+        "es": "Actualizar dependencias",
+        "pl": "Zaktualizuj zależności",
+        "uk": "Оновлення залежностей",
+        "zh-cn": "更新依赖关系"
+      },
       "1.6.1": {
         "en": "Use latest vallox-api with AUTOMATIC profile support",
         "de": "Nutzen Sie die neueste Vallox-API mit automatischer Profilunterstützung.",
@@ -80,19 +93,6 @@
         "pl": "Zaktualizowane zależności (rdzeń i węzeł iobrokera)",
         "uk": "Оновлені залежності (iobroker-core & node)",
         "zh-cn": "更新了依赖项（iobroker-core 和节点）"
-      },
-      "1.2.0": {
-        "en": "Removed NodeJS 10.x support and upgraded to Admin5 and jscontroller 3.3",
-        "de": "NodeJS 10.x support entfernt und auf Admin5 und jscontroller 3.3 aktualisiert",
-        "ru": "Удалена поддержка NodeJS 10.x и обновлено до Admin5 и jscontroller 3.3.",
-        "pt": "Removido o suporte ao NodeJS 10.x e atualizado para Admin5 e jscontroller 3.3",
-        "nl": "Ondersteuning voor NodeJS 10.x verwijderd en geüpgraded naar Admin5 en jscontroller 3.3",
-        "fr": "Suppression de la prise en charge de NodeJS 10.x et mise à niveau vers Admin5 et jscontroller 3.3",
-        "it": "Rimosso il supporto NodeJS 10.x e aggiornato ad Admin5 e jscontroller 3.3",
-        "es": "Se eliminó la compatibilidad con NodeJS 10.x y se actualizó a Admin5 y jscontroller 3.3.",
-        "pl": "Usunięto obsługę NodeJS 10.x i zaktualizowano do wersji Admin5 i jscontroller 3.3",
-        "uk": "Видалено підтримку NodeJS 10.x і оновлено до Admin5 і jscontroller 3.3",
-        "zh-cn": "删除了 NodeJS 10.x 支持并升级到 Admin5 和 jscontroller 3.3"
       }
     },
     "titleLang": {
