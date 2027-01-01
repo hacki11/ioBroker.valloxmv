@@ -24,6 +24,9 @@ Connects your Vallox Air Ventilation system into your ioBroker home automation.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (hacki11) Update dependencies
+
 ### 1.6.1 (2026-07-18)
 - Use latest vallox-api with AUTOMATIC profile support
 
